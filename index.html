@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Business Insights Dashboard</title>
+
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Chart.js -->
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+
+<body>
+
+<!-- Sidebar -->
+<div class="sidebar">
+    <h2>BDC Analytics</h2>
+    <ul>
+        <li class="active">Dashboard</li>
+        <li>Sales</li>
+        <li>Products</li>
+        <li>Customers</li>
+        <li>Reports</li>
+    </ul>
+</div>
+
+<!-- Main Content -->
+<div class="main">
+
+    <!-- Navbar -->
+    <div class="navbar">
+        <h1>Business Insights Dashboard</h1>
+
+        <div class="nav-right">
+            <select id="yearFilter">
+                <option>2022</option>
+                <option>2023</option>
+                <option selected>2024</option>
+            </select>
+        </div>
+    </div>
+
+    <!-- KPI Cards -->
+    <div class="cards">
+        <div class="card">
+            <h4>Total Revenue</h4>
+            <p>$75,000</p>
+        </div>
+
+        <div class="card">
+            <h4>Total Orders</h4>
+            <p>1,800</p>
+        </div>
+
+        <div class="card">
+            <h4>Top Product</h4>
+            <p>Product A</p>
+        </div>
+
+        <div class="card">
+            <h4>Customers</h4>
+            <p>950</p>
+        </div>
+
+        <!-- 🔥 Extra KPI (improves impression) -->
+        <div class="card">
+            <h4>Growth Rate</h4>
+            <p>12%</p>
+        </div>
+    </div>
+
+    <!-- Charts Section -->
+    <div class="charts">
+
+        <div class="chart-box">
+            <h3>Revenue Trend</h3>
+            <canvas id="salesChart"></canvas>
+        </div>
+
+        <div class="chart-box">
+            <h3>Product Distribution</h3>
+            <canvas id="productChart"></canvas>
+        </div>
+
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
